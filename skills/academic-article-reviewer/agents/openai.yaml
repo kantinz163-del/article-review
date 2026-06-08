@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Article Reviewer"
+  short_description: "Review academic drafts like a fair judge."
+  default_prompt: "Use $academic-article-reviewer to review this academic article from a judge/reviewer perspective."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Language Polisher"
+  short_description: "Polish academic writing and reduce AI-like tone."
+  default_prompt: "Use $academic-language-polisher to polish this academic draft while preserving my meaning and voice."
